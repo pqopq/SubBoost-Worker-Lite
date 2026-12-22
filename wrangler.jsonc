@@ -29,7 +29,7 @@
   // 注意：Cloudflare 一键部署会把新建 namespace 的 id 写回 fork 里的本文件，
   // 之后部署脚本会直接沿用该 id（见 scripts/lib/deploy-config.cjs 的 applyKvNamespaceId）。
   "kv_namespaces": [
-    { "binding": "SUBBOOST_KV", "id": "REPLACE_WITH_KV_NAMESPACE_ID" }
+    { "binding": "SUBBOOST_KV", "id": "fddc6df1a8494c6394e06c96d77d0dc0" }
   ],
   // Workers 原生限流：不占 KV 配额，是 `/api/*`、`/sub/*`、`/s/*` 的首选计数来源。
   // namespace_id 只是账号内的数字标识（不是密钥），可以进仓库；period 只允许 10 或 60 秒。
